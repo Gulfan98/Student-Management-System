@@ -35,3 +35,6 @@ Gulfan Khan
 javac -cp ".;lib/*" Main.java
 java -cp ".;lib/*" Main
 ```
+## Project Output
+
+![Student Management System Menu](project-output.png)
