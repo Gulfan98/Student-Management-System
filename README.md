@@ -22,3 +22,16 @@ A Java-based Student Management System using MySQL and JDBC.
 
 ## Author
 Gulfan Khan
+
+## How to Run
+
+1. Install Java and MySQL.
+2. Download the MySQL Connector/J JAR and place it inside the `lib` folder.
+3. Create the `student_db` database and `students` table in MySQL.
+4. Set the `MYSQL_PASSWORD` environment variable.
+5. Compile and run the project in PowerShell:
+
+```powershell
+javac -cp ".;lib/*" Main.java
+java -cp ".;lib/*" Main
+```
